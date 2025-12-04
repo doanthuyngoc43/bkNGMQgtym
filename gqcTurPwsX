@@ -1,0 +1,30 @@
+```python
+import random
+
+options = ["Rock", "Paper", "Scissors"]
+
+player_choice = random.choice(options)
+computer_choice = random.choice(options)
+
+if player_choice == "Rock":
+    if computer_choice == "Paper":
+        print("Computer wins!")
+    elif computer_choice == "Scissors":
+        print("Player wins!")
+    else:
+        print("It's a tie!")
+elif player_choice == "Paper":
+    if computer_choice == "Scissors":
+        print("Computer wins!")
+    elif computer_choice == "Rock":
+        print("Player wins!")
+    else:
+        print("It's a tie!")
+elif player_choice == "Scissors":
+    if computer_choice == "Rock":
+        print("Computer wins!")
+    elif computer_choice == "Paper":
+        print("Player wins!")
+    else:
+        print("It's a tie!")
+```
